@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "TSync",
+	"Description": "Blueprint and general purpose multi threading library",
+	"Category": "Other",
+	"CreatedBy": "Ten Trillion Triangles LLC",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "TSync",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
